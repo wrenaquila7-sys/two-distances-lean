@@ -1,5 +1,5 @@
 name = "twoDistances"
-defaultTargets = ["TwoDistances", "Sharpness"]
+defaultTargets = ["TwoDistances", "Sharpness", "Equality"]
 
 [[require]]
 name = "mathlib"
@@ -15,3 +15,7 @@ name = "TwoDistances"
 
 [[lean_lib]]
 name = "Sharpness"
+
+[[lean_lib]]
+name = "Equality"
+globs = ["Equality.+"]
